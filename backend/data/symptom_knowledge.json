@@ -1,0 +1,231 @@
+{
+  "crop_keywords": {
+    "tomato": ["tomato", "solanum lycopersicum"],
+    "potato": ["potato", "solanum tuberosum"],
+    "pepper": ["pepper", "chilli", "chili", "capsicum"],
+    "grape": ["grape", "vine"],
+    "apple": ["apple"],
+    "citrus": ["citrus", "orange", "lemon", "lime"],
+    "rice": ["rice", "paddy"],
+    "wheat": ["wheat"],
+    "corn": ["corn", "maize"],
+    "banana": ["banana"],
+    "mango": ["mango"],
+    "cotton": ["cotton"]
+  },
+  "healthy_keywords": [
+    "healthy",
+    "normal",
+    "green leaves",
+    "fresh leaves",
+    "no spots",
+    "no visible disease",
+    "looks fine",
+    "vigorous growth"
+  ],
+  "conditions": [
+    {
+      "label": "early_blight",
+      "plants": ["tomato", "potato", "pepper"],
+      "symptoms": [
+        "concentric rings",
+        "target spot",
+        "brown lesion",
+        "dark brown spots",
+        "yellow halo",
+        "older leaves affected",
+        "lower leaves yellow"
+      ],
+      "notes": "Common fungal disease that starts on older leaves and spreads upward."
+    },
+    {
+      "label": "late_blight",
+      "plants": ["tomato", "potato"],
+      "symptoms": [
+        "water soaked spots",
+        "greasy lesions",
+        "rapid leaf collapse",
+        "white mold underside",
+        "dark irregular lesions",
+        "fast spread after rain"
+      ],
+      "notes": "Can spread quickly in cool and humid conditions."
+    },
+    {
+      "label": "leaf_spot",
+      "plants": ["tomato", "pepper", "cotton", "citrus", "apple", "mango"],
+      "symptoms": [
+        "small brown spots",
+        "black spots",
+        "circular lesions",
+        "necrotic spots",
+        "yellowing around spots",
+        "spotty leaves"
+      ],
+      "notes": "Leaf spot patterns may come from fungal or bacterial infections."
+    },
+    {
+      "label": "powdery_mildew",
+      "plants": ["grape", "apple", "citrus", "pepper", "mango"],
+      "symptoms": [
+        "white powder",
+        "powdery coating",
+        "dusty white layer",
+        "chalky patches",
+        "white fungal growth",
+        "powder on leaf surface"
+      ],
+      "notes": "Powdery mildew thrives in warm dry days with humid nights."
+    },
+    {
+      "label": "downy_mildew",
+      "plants": ["grape", "citrus", "corn", "pepper"],
+      "symptoms": [
+        "yellow angular spots",
+        "gray fuzz underside",
+        "downy growth",
+        "leaf curling with mildew",
+        "purple gray mold",
+        "wet weather outbreak"
+      ],
+      "notes": "Often appears after high humidity and prolonged leaf wetness."
+    },
+    {
+      "label": "rust",
+      "plants": ["wheat", "corn", "apple", "bean", "coffee"],
+      "symptoms": [
+        "orange pustules",
+        "rust colored powder",
+        "reddish brown spores",
+        "tiny orange dots",
+        "powdery rust on leaves",
+        "pustules on stem"
+      ],
+      "notes": "Rust pathogens produce distinctive orange or brown spore pustules."
+    },
+    {
+      "label": "anthracnose",
+      "plants": ["mango", "chili", "pepper", "bean", "banana"],
+      "symptoms": [
+        "sunken dark lesions",
+        "black depressed spots",
+        "fruit rot with dark center",
+        "leaf blight and dieback",
+        "pink spore masses"
+      ],
+      "notes": "Anthracnose can affect leaves, stems, and fruits."
+    },
+    {
+      "label": "bacterial_blight",
+      "plants": ["rice", "cotton", "bean", "pomegranate"],
+      "symptoms": [
+        "water soaked streaks",
+        "wilting with leaf burn",
+        "yellow to straw lesions",
+        "oozing from lesions",
+        "tip drying and blight"
+      ],
+      "notes": "Bacterial blight often starts as water-soaked lesions."
+    },
+    {
+      "label": "bacterial_spot",
+      "plants": ["tomato", "pepper", "citrus"],
+      "symptoms": [
+        "greasy black spots",
+        "raised spots",
+        "scab like lesions",
+        "leaf shot hole",
+        "dark specks with yellow halo"
+      ],
+      "notes": "Can affect leaves and fruits, especially in warm wet weather."
+    },
+    {
+      "label": "mosaic_virus",
+      "plants": ["tomato", "pepper", "cucumber", "tobacco", "papaya"],
+      "symptoms": [
+        "mosaic pattern",
+        "patchy light and dark green",
+        "leaf distortion",
+        "blistered leaves",
+        "wrinkled leaves",
+        "stunted growth"
+      ],
+      "notes": "Viral disease with mottled leaves and growth distortion."
+    },
+    {
+      "label": "yellow_leaf_curl_virus",
+      "plants": ["tomato", "pepper"],
+      "symptoms": [
+        "upward leaf curl",
+        "yellow curled leaves",
+        "short internodes",
+        "small thick leaves",
+        "severe stunting"
+      ],
+      "notes": "Frequently spread by whiteflies."
+    },
+    {
+      "label": "leaf_blast",
+      "plants": ["rice", "wheat"],
+      "symptoms": [
+        "spindle shaped lesions",
+        "gray center with brown margin",
+        "diamond shaped spots",
+        "neck blast",
+        "rapid drying of leaves"
+      ],
+      "notes": "Blast lesions are typically spindle or diamond shaped."
+    },
+    {
+      "label": "nutrient_deficiency",
+      "plants": ["tomato", "pepper", "banana", "citrus", "corn"],
+      "symptoms": [
+        "uniform yellowing",
+        "interveinal chlorosis",
+        "purple leaf underside",
+        "leaf edge burn",
+        "pale leaves",
+        "slow growth"
+      ],
+      "notes": "Deficiencies can mimic diseases; inspect pattern and soil nutrition."
+    },
+    {
+      "label": "root_rot",
+      "plants": ["tomato", "pepper", "banana", "cotton", "citrus"],
+      "symptoms": [
+        "wilting despite moisture",
+        "dark roots",
+        "root decay",
+        "stem base rot",
+        "sudden drooping"
+      ],
+      "notes": "Root diseases often cause wilting even when soil is wet."
+    },
+    {
+      "label": "healthy",
+      "plants": [
+        "tomato",
+        "potato",
+        "pepper",
+        "grape",
+        "apple",
+        "citrus",
+        "rice",
+        "wheat",
+        "corn",
+        "banana",
+        "mango",
+        "cotton"
+      ],
+      "symptoms": [
+        "uniform green leaf",
+        "no visible spots",
+        "no curling",
+        "no wilting",
+        "fresh healthy leaves",
+        "normal growth"
+      ],
+      "notes": "Leaf appears healthy based on text symptoms."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.h5
+*.keras
+.env
+uploads/*
+!uploads/.gitkeep
+backend/models/*
+!backend/models/.gitkeep
+.tmp/
+.virtualenv-app-data/

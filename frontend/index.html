@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Plant Disease Detection</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/static/css/style.css" />
+  </head>
+  <body>
+    <div id="loadingOverlay" class="loading-overlay hidden" aria-live="polite">
+      <div class="loading-box">
+        <div class="loading-spinner" aria-hidden="true"></div>
+        <p class="loading-title">Analyzing Plant...</p>
+        <p class="loading-subtitle">Running image model and symptom intelligence.</p>
+      </div>
+    </div>
+
+    <div class="backdrop"></div>
+    <div class="leaf-shape leaf-shape-left"></div>
+    <div class="leaf-shape leaf-shape-right"></div>
+    <p class="made-by">made by "Kalyan Nunna"</p>
+
+    <main class="page">
+      <section class="hero card">
+        <p class="chip">Smart Agriculture AI</p>
+        <h1>Plant Disease Detection</h1>
+        <p class="hero-text">
+          Upload a plant image, describe visible symptoms, and get an instant
+          disease estimate powered by image and text analysis.
+        </p>
+        <div class="hero-tags">
+          <span>Leaf Analysis</span>
+          <span>Symptom Intelligence</span>
+          <span>Farmer Friendly</span>
+        </div>
+      </section>
+
+      <section class="layout">
+        <section class="card upload-card">
+          <div class="section-head">
+            <h2>Analyze Plant</h2>
+            <p>Submit image and notes for disease prediction.</p>
+          </div>
+
+          <form id="detectForm" class="form-grid">
+            <div class="field">
+              <label for="plantImage">Upload Plant Image</label>
+              <input
+                id="plantImage"
+                name="image"
+                type="file"
+                accept="image/*"
+                required
+              />
+            </div>
+
+            <div class="field">
+              <label for="description">Describe What You See</label>
+              <textarea
+                id="description"
+                name="description"
+                rows="6"
+                placeholder="Example: yellowing leaf edges, black spots, and mild curling on top leaves..."
+              ></textarea>
+            </div>
+
+            <button id="submitBtn" type="submit">Analyze Plant</button>
+          </form>
+        </section>
+
+        <aside class="card support-card">
+          <h2>Input Guide</h2>
+          <ul>
+            <li>Use a sharp, close image of affected leaves.</li>
+            <li>Prefer natural daylight for clearer color patterns.</li>
+            <li>Mention powdery layers, spots, wilting, or lesions.</li>
+            <li>Include stage of spread: early, medium, or severe.</li>
+          </ul>
+          <div class="note">
+            Prediction is an AI estimate. Confirm treatment with a local plant
+            expert before applying chemicals.
+          </div>
+        </aside>
+      </section>
+
+      <section id="resultCard" class="card result hidden">
+        <div class="section-head">
+          <h2>Detection Result</h2>
+          <p>Combined output from image model and symptom analysis.</p>
+        </div>
+
+        <div class="result-grid">
+          <article class="result-tile">
+            <p class="label">Final Prediction</p>
+            <p id="finalPrediction" class="value">-</p>
+          </article>
+          <article class="result-tile">
+            <p class="label">Disease Status</p>
+            <p id="diseaseStatus" class="value">-</p>
+          </article>
+          <article class="result-tile">
+            <p class="label">Image Model</p>
+            <p id="imagePrediction" class="value">-</p>
+          </article>
+          <article class="result-tile">
+            <p class="label">Symptom Analysis</p>
+            <p id="symptomPrediction" class="value">-</p>
+            <p id="symptomMeta" class="tile-meta">-</p>
+          </article>
+        </div>
+
+        <p id="advice" class="advice"></p>
+        <div class="possible-block">
+          <p class="label">Possible Diseases</p>
+          <ul id="possibleDiseases" class="possible-list">
+            <li>No candidates yet.</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <script src="/static/js/app.js"></script>
+  </body>
+</html>
